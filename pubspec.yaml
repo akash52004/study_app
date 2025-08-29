@@ -1,0 +1,23 @@
+name: dream_study
+description: A new Flutter project.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.19.0 <4.0.0'
+
+dependencies:  # ✅ Correct! At root level - ONLY ONE dependencies section
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  cupertino_icons: ^1.0.2
+  video_player: ^2.8.6      # ← plays MP4 / HLS / DASH
+  chewie: ^1.7.4            # ← nice controls on top of video_player
+
+dev_dependencies:  # ✅ Correct! At root level
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:  # ✅ Correct! Flutter section is separate
+  uses-material-design: true
